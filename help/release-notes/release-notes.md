@@ -95,14 +95,14 @@ Service Pack 26的關鍵重點包括：
 
 
 * 頁面編輯器中的ContextHub iframe現在有描述性標題屬性。 先前，`contexthub-ui-iframe`元素沒有標題，因此熒幕助讀程式的使用者在焦點移至它時無法識別它。 標題現在會顯示在每個編輯器頁面和檢視上，包括畫布、側邊欄和版面預覽。 (SITES-24650)
-* Sites Console篩選邊欄中的篩選按鈕未在已儲存的搜尋和選取搜尋目錄欄位上方新增可見標籤。 稽核報告指出焦點離開按鈕、按下按鍵或按一下按鈕時，標籤隨即出現。 測試無法重現行為，因此不需要變更。 (SITES-24706)
+* Sites Console篩選邊欄中的篩選按鈕未在已儲存的搜尋和Select搜尋目錄欄位上方新增可見標籤。 稽核報告指出焦點離開按鈕、按下按鍵或按一下按鈕時，標籤隨即出現。 測試無法重現行為，因此不需要變更。 (SITES-24706)
 * 「網站」主控台應用程式導覽中的連結現在會更清晰可見。 連結文字元合4.5:1的對比率，但細字型粗細和較小尺寸使連結難以看見。 較大的字型粗細與大小讓視力不佳的使用者更容易閱讀文字。 (SITES-24723)
 * 熒幕助讀程式不再在「使用者偏好設定」強制回應視窗的工具提示內容前宣告「空白」。 先前資訊圖示使用`role="tooltip"`搭配`aria-labelledby`參考，因此NVDA會先讀取空白標籤。 圖示現在使用`role="button"`和`aria-label`的「資訊」，而變更會套用至共用此模式的Coral表單元件。 (SITES-24732)
 * 「刪除」強制回應視窗中的「刪除」按鈕現在符合WCAG 1.4.3的4.5:1對比度要求。 先前，作者選取專案並按一下「動作工具列」中的「刪除」後，紅色背景的白色文字會提供3.9:1的比率。 較深的按鈕顏色讓視力不佳的作者看得懂標籤。 (SITES-24772)
 * Sites主控台參照邊欄中的參照標題現在使用標題元素而非`div`。 以前，熒幕助讀程式無法將文字宣告為標題，因此使用者無法依標題導覽。 標題也會顯示在初始「參照」檢視的頂端。 (SITES-24967)
 * Sites控制檯篩選邊欄中摺疊式功能表按鈕的焦點指標現在符合WCAG 1.4.11的3:1對比度要求。 之前，藍色指示燈在背景中顯示了2.3:1的比率，這使得鍵盤使用者很難找到「標籤」摺疊式功能表按鈕。 更新後的色彩可為鍵盤使用者提供清晰的焦點提示。 (SITES-24986)
 * Sites主控台篩選器邊欄中選項按鈕的焦點指標現在符合WCAG 1.4.11的對比度要求3:1。 之前，淡藍色指示器在背景顯示的比例為1.7:1。 鍵盤使用者現在可以在「修改日期」設定追蹤器中追蹤其位置。 (SITES-24987)
-* 在「頁面編輯器」側邊欄中，路徑和標籤欄位旁的「選取」按鈕不再使用核取方塊圖示。 之前，圖示建議進行切換，但啟動按鈕會開啟包含「樹狀目錄」的強制回應視窗。 「選取」按鈕現在會正確傳達其功能，同樣適用於「影像」和「預告」模式。 (SITES-25210)
+* 頁面編輯器側邊欄中，路徑和標籤欄位旁的Select按鈕不再使用核取方塊圖示。 之前，圖示建議進行切換，但啟動按鈕會開啟包含「樹狀目錄」的強制回應視窗。 Select按鈕現在可正確傳達其功能，而影像和Teaser模式同樣適用。 (SITES-25210)
 * 熒幕助讀程式現在會略過頁面編輯器側邊欄中的資產縮圖影像。 之前，每個影像都附有複製可見資產名稱的替代文字，因此使用者會聽到相同的文字兩次。 空白`alt`屬性將影像標示為裝飾性，並將名稱保留在卡片標題中。 (SITES-25213)
 * 熒幕助讀程式會將側邊欄「元件」清單識別為清單。 稽核將專案報告為不相關的元素，但測試確認標籤使用清單元素和清單專案。 不需要變更程式碼。 (SITES-25214)
 * 「頁面編輯器」側邊欄中元件的資訊圖示會變大且更容易檢視。 先前，圖示使用的超小尺寸約12畫素，視力缺佳的使用者很難看清。 圖示現在使用中等大小。(SITES-25217)
@@ -211,7 +211,7 @@ Service Pack 26的關鍵重點包括：
 #### 啟動{#sites-launches-6526}
 
 * 提升啟動的時間軸專案現在會以使用者的語言顯示。 先前，在作者促銷啟動專案並在Sites中開啟網站時間軸後，「已建立的版本」和「促銷啟動專案之前」字串仍保留英文。 更新的資源提供所有地區設定的翻譯。 (SITES-13389)
-* 「啟動」篩選器面板中的「選取啟動Source預留位置路徑」會顯示完整。 之前，由於文字不符合欄位，因此在法文、義大利文和葡萄牙文等當地語系化介面中截斷文字。 更新的版面配置會顯示完整的預留位置。 (SITES-42792)
+* 「啟動」篩選器面板中Launch Source預留位置的Select路徑會完整顯示。 之前，由於文字不符合欄位，因此在法文、義大利文和葡萄牙文等當地語系化介面中截斷文字。 更新的版面配置會顯示完整的預留位置。 (SITES-42792)
 * 「工具>網站>啟動」中的「上線日期」欄不再顯示德文、法文、西班牙文、義大利文、巴西葡萄牙文和繁體中文語言環境的AM或PM。 之前，欄使用不符合這些地區設定的12小時格式。 欄現在會顯示24小時格式。 (SITES-43178)
 
 
@@ -385,7 +385,7 @@ Service Pack 26的關鍵重點包括：
 
 #### Platform{#foundation-platform-6526}
 
-* AEM登入頁面頁尾的「說明」連結現在會開啟一個工作頁面。 之前，該連結指向的marketing.adobe.com URL已不存在。 頁尾設定現在使用[Adobe Experience Manager檔案](https://experienceleague.adobe.com/zh-hant/docs/experience-manager) URL。 (NPR-44388)
+* AEM登入頁面頁尾的「說明」連結現在會開啟一個工作頁面。 之前，該連結指向的marketing.adobe.com URL已不存在。 頁尾設定現在使用[Adobe Experience Manager檔案](https://experienceleague.adobe.com/en/docs/experience-manager) URL。 (NPR-44388)
 * 增強功能：AEM傳送電子郵件時，客戶要求使用Microsoft Graph API做為SMTP的替代方案。 票證解析為重複，因為另一個票證已實作Graph API流程。 使用OAuth 2.0的SMTP仍適用於需要離開SMTP基本驗證的客戶。 (GRANITE-57478)
 
 * 在&#x200B;**工具** > **一般** > **組態**&#x200B;瀏覽器中，[有效許可權]對話方塊中的字串現在會正確對齊。 先前，在您選取資料夾、按一下「屬性」並按一下「有效許可權」後，系統會顯示一個反白的字串。 更新版面配置規則以恢復對齊方式。 (CQ-4359166)
@@ -393,7 +393,7 @@ Service Pack 26的關鍵重點包括：
 
 #### 專案 {#foundation-projects-6526}
 
-「選取i18n字典」對話方塊中的「選取根目錄」字串現在會完整顯示。 之前，當您建立翻譯專案並新增i18n字典後，文字在數個當地語系化介面中被切斷。 更新的`cq-projects-translation-content`封裝為字串提供足夠的空間。 (CQ-4355405)
+Select i18n字典對話方塊中的「Select根目錄」字串現在會完整顯示。 之前，當您建立翻譯專案並新增i18n字典後，文字在數個當地語系化介面中被切斷。 更新的`cq-projects-translation-content`封裝為字串提供足夠的空間。 (CQ-4355405)
 
 <!--
 #### Security{#foundation-security-6526}
@@ -442,7 +442,7 @@ List元件的樣式選項現在會以使用者的語言顯示。 先前，在作
 
 1. 開啟封裝管理員，然後選取&#x200B;**[!UICONTROL 上傳封裝]**&#x200B;以上傳封裝。 如需詳細資訊，請參閱[封裝管理員](/help/sites-administering/package-manager.md)。
 
-1. 選取封裝，然後選取&#x200B;**[!UICONTROL 安裝]**。
+1. 將套件Select，然後選取&#x200B;**[!UICONTROL 安裝]**。
 
 1. 若要更新S3聯結器，請在安裝Service Pack後停止執行個體，將現有聯結器取代為安裝資料夾中提供的新二進位檔案，然後重新啟動執行個體。 請參閱[Amazon S3資料存放區](/help/sites-deploying/data-store-config.md#upgrading-to-a-new-version-of-the-s-connector)。
 
@@ -455,7 +455,7 @@ List元件的樣式選項現在會以使用者的語言顯示。 先前，在作
 您可以使用兩種不同的方法來安裝[!DNL Experience Manager] 6.5.26.0.<!-- UPDATE FOR EACH NEW RELEASE -->
 
 * 伺服器上線時，請將封裝放入`../crx-quickstart/install`資料夾。 套件會自動安裝。
-* 使用封裝管理員[&#128279;](/help/sites-administering/package-manager.md#package-share)的HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
+* 使用封裝管理員](/help/sites-administering/package-manager.md#package-share)的[HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
 
 >[!NOTE]
 >
@@ -535,7 +535,7 @@ Adobe打算在產品生命週期結束前保留這些較舊的端點。 Adobe �
 
 <!-- THESE KNOWN ISSUES CARRY OVER EACH RELEASE. THE "PRODUCT UPDATES TEAM" IS SUPPOSED TO VERIFY EACH ISSUE AND LET YOU KNOW IF ANYTHING NEEDS TO BE ADDED, DELETED, OR CHANGED IN THIS LIST. -->
 
-* 與Oak相關的&#x200B;**&#x200B;**
+* 與Oak相關的&#x200B;****
 從Service Pack 13及更高版本開始，下列錯誤記錄檔開始出現，這會影響持續性快取：
 
   ```shell
@@ -618,7 +618,7 @@ Adobe打算在產品生命週期結束前保留這些較舊的端點。 Adobe �
 
   從舊版Service Pack升級至Experience Manager 6.5.26.0後，CRXDE Lite套件組合版本排序會導致Experience Manager無法選取預期的套件。 若要修正版本順序，請安裝Service Pack 26，然後從Software Distribution下載並安裝Hotfix [`CRXDE Lite hotfix GRANITE-76725`](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq660%2Fhotfixes%2Fgranite-76725%2Fcq-6.5.26-hotfix-GRANITE-76725-1.0.zip)。 此Hotfix為僅限版本的更新。 其中不包含程式碼或功能變更。 (GRANITE-76725)
 
-* 內容片段 — 預覽失敗，因為大型片段樹受到DoS保護。 請參閱有關預設GraphQL查詢執行器組態選項[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-23945)的KB文章(SITES-17934)
+* 內容片段 — 預覽失敗，因為大型片段樹受到DoS保護。 請參閱有關預設GraphQL查詢執行器組態選項](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-23945)的[KB文章(SITES-17934)
 
 ### AEM Forms的已知問題 {#known-issues-aem-forms-6526}
 
@@ -690,11 +690,11 @@ Adobe打算在產品生命週期結束前保留這些較舊的端點。 Adobe �
 這些網站僅供客戶使用。 若您是客戶並且需要存取權，請聯絡您的 Adobe 客戶經理。
 
 * [在 licensing.adobe.com 下載產品](https://licensing.adobe.com/)
-* [聯絡 Adobe 客戶支援](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#)。
+* [聯絡 Adobe 客戶支援](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#)。
 
 >[!MORELIKETHIS]
 >
->* [[!DNL Experience Manager] 產品頁面](https://business.adobe.com/tw/products/experience-manager/adobe-experience-manager.html)
+>* [[!DNL Experience Manager] 產品頁面](https://business.adobe.com/products/experience-manager/adobe-experience-manager.html)
 >* [[!DNL Experience Manager] 6.5檔案](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65)
 >* [訂閱Adobe優先產品更新](https://www.adobe.com/tw/subscription/priority-product-update.html)
 

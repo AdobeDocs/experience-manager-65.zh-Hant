@@ -34,11 +34,11 @@ ht-degree: 2%
 ---
 # 調適型表單規則編輯器{#adaptive-forms-rule-editor}
 
-<span class="preview">Adobe 建議使用新式且可擴充的資料擷取[核心元件](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/adaptive-forms/introduction.html?lang=zh-Hant)，用來[建立新的最適化表單](/help/forms/using/create-an-adaptive-form-core-components.md)或[將最適化表單新增到 AEM Sites 頁面](/help/forms/using/create-or-add-an-adaptive-form-to-aem-sites-page.md)。 這些元件代表最適化表單建立方面的重大進步，可確保令人印象深刻的使用者體驗。 本文會介紹使用基礎元件編寫最適化表單的舊方法。</span>
+<span class="preview">Adobe 建議使用新式且可擴充的資料擷取[核心元件](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/adaptive-forms/introduction.html)，用來[建立新的最適化表單](/help/forms/using/create-an-adaptive-form-core-components.md)或[將最適化表單新增到 AEM Sites 頁面](/help/forms/using/create-or-add-an-adaptive-form-to-aem-sites-page.md)。 這些元件代表最適化表單建立方面的重大進步，可確保令人印象深刻的使用者體驗。 本文會介紹使用基礎元件編寫最適化表單的舊方法。</span>
 
 | 版本 | 文章連結 |
 | -------- | ---------------------------- |
-| AEM as a Cloud Service | [按一下這裡](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/add-rules-and-use-expressions-in-an-adaptive-form/rule-editor.html?lang=zh-Hant) |
+| AEM as a Cloud Service | [按一下這裡](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/add-rules-and-use-expressions-in-an-adaptive-form/rule-editor.html) |
 | AEM 6.5 | 本文章 |
 
 ## 概觀 {#overview}
@@ -218,7 +218,7 @@ _
 
 ### 設定值 {#set-value-of}
 
-**規則型別的**&#x200B;設定值可讓您依據指定的條件是否符合，來設定表單物件的值。 值可以設定為另一個物件的值、常值字串、從數學運算式或函式衍生的值、另一個物件的屬性值，或表單資料模型服務的輸出。 同樣地，您可以檢查元件、字串、屬性或衍生自函式或數學運算式的值的條件。
+]**規則型別的**[!UICONTROL &#x200B;設定值可讓您依據指定的條件是否符合，來設定表單物件的值。 值可以設定為另一個物件的值、常值字串、從數學運算式或函式衍生的值、另一個物件的屬性值，或表單資料模型服務的輸出。 同樣地，您可以檢查元件、字串、屬性或衍生自函式或數學運算式的值的條件。
 
 規則型別的「設定值」不適用於所有表單物件，例如面板和工具列按鈕。 標準的「設定值」規則具有以下結構：
 
@@ -356,10 +356,10 @@ _
 
 若要根據表單資料模型定義規則：
 
-1. 從下拉式清單中選取&#x200B;**服務輸出**。
-1. 選取資料模型物件。
-1. 從&#x200B;**顯示值**&#x200B;下拉式清單中選取資料模型物件屬性。 最適化表單中的核取方塊數目是從資料庫中為該屬性定義的例項數目衍生而來。
-1. 從&#x200B;**儲存值**&#x200B;下拉式清單中選取資料模型物件屬性。
+1. 下拉式清單中的Select **服務輸出**。
+1. Select資料模型物件。
+1. 從&#x200B;**顯示值**&#x200B;下拉式清單中Select資料模型物件屬性。 最適化表單中的核取方塊數目是從資料庫中為該屬性定義的例項數目衍生而來。
+1. 從&#x200B;**儲存值**&#x200B;下拉式清單中Select資料模型物件屬性。
 
 ![FDM集選項](assets/fdm_set_options_new.png)
 
@@ -370,13 +370,13 @@ _
 若要啟動規則編輯器使用者介面：
 
 1. 以撰寫模式開啟最適化表單。
-1. 選取您要編寫規則的表單物件，然後在元件工具列中選取![edit-rules](assets/edit-rules.png)。 規則編輯器使用者介面隨即顯示。
+1. Select您要為其寫入規則的表單物件，並在元件工具列中選取![edit-rules](assets/edit-rules.png)。 規則編輯器使用者介面隨即顯示。
 
    ![create-rules](assets/create-rules.png)
 
    此檢視中會列出所選表單物件上的任何現有規則。 如需有關管理現有規則的資訊，請參閱[管理規則](#manage-rules)。
 
-1. 選取&#x200B;**[!UICONTROL 建立]**&#x200B;以撰寫新規則。 第一次啟動規則編輯器時，規則編輯器使用者介面的視覺化編輯器預設會開啟。
+1. Select **[!UICONTROL 建立]**&#x200B;以撰寫新規則。 第一次啟動規則編輯器時，規則編輯器使用者介面的視覺化編輯器預設會開啟。
 
    ![規則編輯器UI](assets/rule-editor-ui.png)
 
@@ -453,7 +453,7 @@ AEM Forms會追蹤您上次用來撰寫規則的規則編輯器模式。 當您�
 
 1. 首先，根據使用者為「婚姻狀況」選項按鈕選取的選項，撰寫規則以控制「配偶薪資」欄位的可見度。
 
-   以編寫模式開啟貸款申請表單。 選取&#x200B;**婚姻狀況**&#x200B;元件並選取![編輯 — 規則](assets/edit-rules.png)。 接著，選取&#x200B;**[!UICONTROL 建立]**&#x200B;以啟動規則編輯器。
+   以編寫模式開啟貸款申請表單。 Select **婚姻狀況**&#x200B;元件並選取![編輯 — 規則](assets/edit-rules.png)。 接著，選取&#x200B;**[!UICONTROL 建立]**&#x200B;以啟動規則編輯器。
 
    ![write-rules-visual-editor-1](assets/write-rules-visual-editor-1.png)
 
@@ -461,7 +461,7 @@ AEM Forms會追蹤您上次用來撰寫規則的規則編輯器模式。 當您�
 
    雖然您無法變更或修改選取的物件，但可以使用規則下拉式清單（如下所示）來選取其他規則型別。 如果您想在其他物件上建立規則，請選取「取消」結束規則編輯器，然後從想要的表單物件再次啟動它。
 
-1. 選取&#x200B;**[!UICONTROL 選取狀態]**&#x200B;下拉式清單，並選取&#x200B;**[!UICONTROL 等於]**。 **[!UICONTROL 輸入字串]**&#x200B;欄位就會顯示。
+1. Select **[!UICONTROL Select State]**&#x200B;下拉式清單並選取&#x200B;**[!UICONTROL 等於]**。 **[!UICONTROL 輸入字串]**&#x200B;欄位就會顯示。
 
    ![write-rules-visual-editor-2](assets/write-rules-visual-editor-2.png)
 
@@ -475,7 +475,7 @@ AEM Forms會追蹤您上次用來撰寫規則的規則編輯器模式。 當您�
 
    您已將條件定義為`When Marital Status is equal to Married`。 接著，定義若此條件為True時要執行的動作。
 
-1. 在Then陳述式中，從&#x200B;**[!UICONTROL 選取動作]**&#x200B;下拉式清單中選取&#x200B;**[!UICONTROL 顯示]**。
+1. 在Then陳述式中，從&#x200B;**[!UICONTROL Select動作]**&#x200B;下拉式清單中選取&#x200B;**[!UICONTROL 顯示]**。
 
    ![write-rules-visual-editor-5](assets/write-rules-visual-editor-5.png)
 
@@ -503,7 +503,7 @@ AEM Forms會追蹤您上次用來撰寫規則的規則編輯器模式。 當您�
 
    在撰寫模式中，選取&#x200B;**[!UICONTROL 貸款資格]**&#x200B;欄位，然後選取![編輯規則](assets/edit-rules.png)。 接著，選取&#x200B;**[!UICONTROL 建立]**&#x200B;以啟動規則編輯器。
 
-1. 從規則下拉式清單中選取&#x200B;**[!UICONTROL 設定值]**。
+1. Select **[!UICONTROL 從規則下拉式清單中設定]**&#x200B;規則的值。
 
    ![write-rules-visual-editor-10](assets/write-rules-visual-editor-10.png)
 
@@ -513,11 +513,11 @@ AEM Forms會追蹤您上次用來撰寫規則的規則編輯器模式。 當您�
 
 1. 在運算式欄位中：
 
-   * 從Forms物件標籤中選取或拖放第一個&#x200B;**放置物件中的** Salary **欄位，或選取這裡**&#x200B;欄位。
+   * Select或從Forms物件索引標籤中拖放第一個&#x200B;**拖放物件或選取此處**&#x200B;欄位中的&#x200B;**Salary**&#x200B;欄位。
 
-   * 從&#x200B;**選取運運算元**&#x200B;欄位中選取&#x200B;**加號**。
+   * 來自&#x200B;**Select運運算元**&#x200B;欄位的Select **Plus**。
 
-   * 從「Forms物件」標籤中選取或拖放其他&#x200B;**拖放物件的**&#x200B;配偶薪資&#x200B;**欄位，或選取這裡**&#x200B;欄位。
+   * Select或從Forms物件索引標籤拖放其他&#x200B;**拖放物件或選取此處**&#x200B;欄位中的&#x200B;**配偶薪資**&#x200B;欄位。
 
    ![write-rules-visual-editor-12](assets/write-rules-visual-editor-12.png)
 
@@ -531,21 +531,21 @@ AEM Forms會追蹤您上次用來撰寫規則的規則編輯器模式。 當您�
 
    >[!NOTE]
    >
-   >您可以在「選取選項」欄位中使用元件、函式、數學運算式和屬性值來建立複雜運算式。
+   >您可以使用Select選項欄位中的元件、函式、數學運算式和屬性值，以建立複雜運算式。
 
    接著，建立條件，當傳回True時，執行運算式。
 
-1. 選取&#x200B;**新增條件**&#x200B;以新增When陳述式。
+1. Select **新增條件**&#x200B;以新增When陳述式。
 
    ![write-rules-visual-editor-15](assets/write-rules-visual-editor-15.png)
 
    在When陳述式中：
 
-   * 從Forms物件索引標籤中選取或拖放第一個&#x200B;**放置物件的**&#x200B;婚姻狀況&#x200B;**欄位，或選取這裡**&#x200B;欄位。
+   * Select或從Forms物件索引標籤拖放第一個&#x200B;**放置物件或選取此處**&#x200B;欄位中的&#x200B;**婚姻狀況**&#x200B;欄位。
 
-   * 從&#x200B;**選取運運算元**&#x200B;欄位中選取等於&#x200B;**的i**。
+   * 來自&#x200B;**Select運運算元**&#x200B;欄位的Select i **等於**。
 
-   * 選取其他&#x200B;**拖放物件中的字串，或選取這裡**&#x200B;欄位，並在&#x200B;**輸入字串**&#x200B;欄位中指定&#x200B;**已婚**。
+   * 其他&#x200B;**拖放物件中的Select String或選取此處**&#x200B;欄位，並在&#x200B;**輸入字串**&#x200B;欄位中指定&#x200B;**已婚**。
 
    規則最後會顯示在規則編輯器中，如下所示。  ![write-rules-visual-editor-16](assets/write-rules-visual-editor-16.png)
 
@@ -567,7 +567,7 @@ AEM Forms會追蹤您上次用來撰寫規則的規則編輯器模式。 當您�
 
 新增至表單超級使用者群組的使用者可使用程式碼編輯器。 規則編輯器會自動為您使用視覺化編輯器建立的任何規則產生JavaScript程式碼。 您可以從視覺化編輯器切換到程式碼編輯器以檢視產生的程式碼。 不過，如果您在程式碼編輯器中修改規則程式碼，則無法切換回視覺化編輯器。 如果您偏好在程式碼編輯器中而不是視覺化編輯器中撰寫規則，您可以在程式碼編輯器中重新撰寫規則。 視覺化程式碼編輯器切換器可協助您在兩種模式之間切換。
 
-程式碼編輯器JavaScript是適用性表單的運算式語言。 所有運算式都是有效的JavaScript運算式，並使用適用性表單指令碼模型API。 這些運算式會傳回某些型別的值。 如需最適化表單類別、事件、物件和公用API的完整清單，請參閱[最適化表單的JavaScript資料庫API參考](https://helpx.adobe.com/tw/experience-manager/6-5/forms/javascript-api/index.html)。
+程式碼編輯器JavaScript是適用性表單的運算式語言。 所有運算式都是有效的JavaScript運算式，並使用適用性表單指令碼模型API。 這些運算式會傳回某些型別的值。 如需最適化表單類別、事件、物件和公用API的完整清單，請參閱[最適化表單的JavaScript資料庫API參考](https://helpx.adobe.com/experience-manager/6-5/forms/javascript-api/index.html)。
 
 如需有關在程式碼編輯器中編寫規則的准則的詳細資訊，請參閱[最適化表單運算式](/help/forms/using/adaptive-form-expressions.md)。
 
@@ -770,7 +770,7 @@ var c = {
 * **重新排序**：您建立的任何新規則都會棧疊在規則清單底部。 規則會從上到下執行。 頂端的規則會先執行，接著是相同型別的其他規則。 例如，如果您分別從上方的第一、第二、第三和第四個位置有When、Show、Enable和When規則，則頂端的規則會先執行，接著在第四個位置執行When規則。 接著會執行「顯示」和「啟用」規則。
 您可以對規則點選![排序規則](assets/sort-rules.png)或將其拖放到清單中所需的順序來變更規則的順序。
 
-* **編輯**：若要編輯規則，請選取規則標題旁的核取方塊。 會出現編輯和刪除規則的其他選項。 選取&#x200B;**編輯**，根據用來建立規則的模式，在視覺化或程式碼編輯器模式中開啟規則編輯器中的選取規則。
+* **編輯**：若要編輯規則，請選取規則標題旁的核取方塊。 會出現編輯和刪除規則的其他選項。 Select **編輯**&#x200B;以在視覺化或程式碼編輯器模式下，根據用來建立規則的模式，在規則編輯器中開啟選取的規則。
 
 * **刪除**：若要刪除規則，請選取該規則並選取&#x200B;**刪除**。
 
@@ -784,17 +784,17 @@ var c = {
 
 若要複製貼上規則，請執行下列動作：
 
-1. 選取您要從中複製規則的表單物件，然後在元件工具列中選取![editrule](assets/editrule.png)。 規則編輯器使用者介面會出現，並選取表單物件，而現有規則會出現。
+1. Select您要從中複製規則的表單物件，並在元件工具列中選取![editrule](assets/editrule.png)。 規則編輯器使用者介面會出現，並選取表單物件，而現有規則會出現。
 
    ![複製規則](assets/copyrule.png)
 
    如需有關管理現有規則的資訊，請參閱[管理規則](#manage-rules)。
 
-1. 選取規則標題旁的核取方塊。 管理規則的其他選項隨即顯示。 選取「**複製**」。
+1. Select規則標題旁的核取方塊。 管理規則的其他選項隨即顯示。 選取「**複製**」。
 
    ![copyrule2](assets/copyrule2.png)
 
-1. 選取您要貼上規則的其他表單物件，並選取&#x200B;**貼上**。 此外，您可以編輯規則以對其進行變更。
+1. Select另一個您要貼上規則的表單物件，並選取&#x200B;**貼上**。 此外，您可以編輯規則以對其進行變更。
 
    >[!NOTE]
    >
@@ -810,7 +810,7 @@ var c = {
 
 ![complexexpression](assets/complexexpression.png)
 
-您也可以拖放規則中的條件以進行編輯。 選取並將滑鼠游標停留在條件前的控制代碼（ ![控制代碼](assets/handle.png)）上。 指標變成如下所示的手形符號後，請將條件拖放至規則內的任何位置。 規則結構會變更。
+您也可以拖放規則中的條件以進行編輯。 Select並將滑鼠游標停留在條件前的控制代碼（ ![控制代碼](assets/handle.png)）上。 指標變成如下所示的手形符號後，請將條件拖放至規則內的任何位置。 規則結構會變更。
 
 ![拖放](assets/drag-and-drop.png)
 
