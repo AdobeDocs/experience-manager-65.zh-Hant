@@ -23,9 +23,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 0619d81cc1270ec91062fc1f4e4ca0a59a388cfc
+source-git-commit: d54bbb093ae561356a73044f9e6fa8e2f8caf6f1
 workflow-type: tm+mt
-source-wordcount: '8294'
+source-wordcount: '8287'
 ht-degree: 2%
 ---
 # [!DNL Adobe Experience Manager] 6.5最新Service Pack發行說明 {#aem-service-pack-release-notes}
@@ -144,7 +144,7 @@ Service Pack 26的關鍵重點包括：
 
 * 「編輯內容片段」按鈕會立即出現，供內容片段編輯器中的每個多欄位參考使用。 以前，按鈕會一直隱藏，直到作者儲存父片段為止，而且在他們開啟路徑瀏覽器後沒有任何反應。 編輯器現在會在首次轉譯時建置動作清單，讓作者無需額外步驟即可開啟參照的片段。 (SITES-43733)
 
-* 中文、日文和韓文字元在建立內容片段對話方塊預留位置中不再以斜體顯示。 先前，斜體樣式套用至&#x200B;**Assets** > **檔案**&#x200B;底下的CJK字元，造成文字難以閱讀。 更新的樣式會略過CJK語言的斜體。 (SITES-43548)
+* 中文、日文和韓文字元在建立內容片段對話方塊中不再以斜體顯示。 先前，斜體樣式套用至&#x200B;**Assets** > **檔案**&#x200B;底下的CJK字元，造成文字難以閱讀。 更新的樣式會略過CJK語言的斜體。 (SITES-43548)
 * Granite UI更新後，內容片段編輯器會正確驗證欄位。 最近的Granite UI變更導致回歸，因此編輯器使用者端程式庫不再符合新的驗證行為。 已調整的程式庫和測試可解決不符問題。 (SITES-46650)
 
 
@@ -224,7 +224,7 @@ Service Pack 26的關鍵重點包括：
 
 * 在&#x200B;**工具** > **作業**&#x200B;下之「健全狀況報告」頁面上的字串現在會以使用者的語言顯示。 先前，資源搜尋路徑、維護、復寫佇列、記錄錯誤、作用中套件組合和要求效能的訊息仍以英文顯示。 更新的i18n資源可提供翻譯，而遞補檔案則可保持字串可用。 (NPR-44279)
 
-* 錯誤訊息「勾選「手動新增」選項時，會忽略「JSON路徑」的設定」現在會在&#x200B;**工具** > **Assets** > **中繼資料結構**&#x200B;主控台中以使用者的語言顯示。 之前，作者新增下拉式元素、選取透過JSON路徑新增，並切換為手動新增後，訊息仍維持英文。 更新的資源會提供翻譯。 (ASSETS-31575)
+* 錯誤訊息「核取「手動新增」選項時，會忽略「JSON路徑」的設定」現在會在&#x200B;**工具** > **Assets** > **中繼資料結構**&#x200B;主控台視窗中以使用者的語言顯示。 之前，作者新增下拉式元素、選取透過JSON路徑新增，並切換為手動新增後，訊息仍維持英文。 更新的資源會提供翻譯。 (ASSETS-31575)
 * **Assets** > **管理**&#x200B;標籤中的「提升」字串現在會以使用者的語言顯示。 之前，當您在選取「促銷」後將游標移至智慧標籤上時，字串仍維持為英文。 更新的資源會提供所有地區設定的翻譯。 (ASSETS-36070)
 * 新增按鈕標籤不再與&#x200B;**資料夾屬性** > **資產貢獻**&#x200B;中的按鈕重疊。 之前，當您使用「Asset contribution」設定建立資料夾後，文字與德文、義大利文和巴西葡萄牙文介面的按鈕發生衝突。 更新的樣式為較長的翻譯標籤提供了足夠的空間。 (ASSETS-36746)
 * Assets清單檢視中的欄標題現在會在日文介面中水準顯示。 之前，標題會垂直顯示在&#x200B;**Assets** > **檔案**&#x200B;下方的清單檢視中，以及內容片段編輯器的卡片檢視中。 更新的`cq-dam-content`套件修正文字方向。(ASSETS-43105)
@@ -240,7 +240,7 @@ Service Pack 26的關鍵重點包括：
 * 在&#x200B;**工具** > **作業** > **診斷**&#x200B;下之「使用者同步診斷」工具中的字串現在會以使用者的語言顯示。 之前，此工具會在當地語系化介面中顯示英文文字。 更新的`com.adobe.granite.platform.i18n`組合會提供翻譯。 (NPR-44481)
 * 設定流程現在會以使用者的語言顯示好記的錯誤訊息。 以往，AEM設定頁面中的失敗會產生技術或未翻譯的文字。 更新的`com.adobe.granite.ui.content`套件組合會處理錯誤並提供本地化訊息。 (NPR-44840)
 * 當您在&#x200B;**安全性** > **群組**&#x200B;中變更已刪除群組屬性時顯示的錯誤訊息，現在會以使用者的語言顯示。 以前，本地化介面的訊息仍以英文顯示。 更新的`com.adobe.granite.security.content`組合會提供翻譯。 (NPR-44841)
-* 錯誤訊息「將變更儲存至群組時發生錯誤！」 現在會在&#x200B;**安全性** > **群組** > **編輯群組**&#x200B;主控台中以使用者的語言顯示。 以前，訊息會保留為英文以供本地化介面使用。 更新的`com.adobe.granite.security.content`組合會提供翻譯。 (NPR-44842)
+* 錯誤訊息「將變更儲存至群組時發生錯誤！」 現在會在&#x200B;**安全性** > **群組** > **編輯群組**&#x200B;主控台視窗中以使用者的語言顯示。 以前，訊息會保留為英文以供本地化介面使用。 更新的`com.adobe.granite.security.content`組合會提供翻譯。 (NPR-44842)
 * 中文、日文和韓文字元不再以斜體顯示在收件匣圖示錯誤訊息中。 以前，斜體樣式會扭曲字元，使文字更難以閱讀。 更新的`com.adobe.granite.ui.coralui3`組合會移除這些語言的樣式。 (NPR-44843)
 * **作業** > **監視**&#x200B;中的數字現在會遵循使用者的地區設定格式。 以前，無論介面語言為何，頁面都會以固定格式顯示數字。 更新的`com.adobe.granite.monitoring.dashboard`組合套用正確的分隔符號和格式。 (NPR-44844)
 * Explain Query索引標籤現在會顯示「Query Builder Debugger工具」。 使用者語言中的連結。 之前，由於字串未外部化，當地語系化的介面中遺漏連結文字。 更新的`com.adobe.granite.monitoring.dashboard`套件組合會將其還原。 (NPR-44845)
@@ -255,7 +255,7 @@ Service Pack 26的關鍵重點包括：
 * 範本編輯器元件原則編輯器中的錯誤訊息現在會以使用者的語言顯示。 先前，當作者編輯元件原則或建立新元件原則時，訊息「資源{}無法修改」和「無法建立節點於」仍為英文。 更新的資源提供所有支援地區設定的翻譯。 (SITES-17475)
 * 現在，當您從「影像」下拉式清單中選擇「段落」後，「頁面編輯器」中的「Assets」標籤會在「Select元件」下拉式清單中顯示翻譯字串。 之前，由於本地化資源缺乏「其他」字串，因此顯示為英文。 更新的字典提供所有地區設定的翻譯。 (SITES-21481)
 * 頁面編輯器設定元件對話方塊中的資訊工具提示不再顯示額外的分行符號。 以前，PDF Viewer和進度列等元件的工具提示會笨拙地包裝在數個區域設定中。 工具提示現在可以正確換行，且斷字功能可如預期運作。 (SITES-38567)
-* 工具提示「要退出文字編輯器請按Esc鍵」現在會以使用者的語言顯示在「文字元件設定」對話方塊中。 之前，由於本地化資源缺乏字串，因此該字串會以英文顯示。 工具提示現在會在所有地區設定中翻譯。 (SITES-43186)
+* 工具提示「要退出文字編輯器請按Esc鍵」現在會以使用者的語言顯示在文字元件設定對話方塊中。 之前，由於本地化資源缺乏字串，因此該字串會以英文顯示。 工具提示現在會在所有地區設定中翻譯。 (SITES-43186)
 * 範本編輯器中的STRUCTURE標籤現在會以使用者的語言顯示。 之前，由於本地化資源中缺少字串，所以在作者開啟最適化表單範本時，標籤仍維持為英文。 標籤現在會在所有地區設定中翻譯。 (SITES-43599)
 
 
@@ -298,7 +298,7 @@ Service Pack 26的關鍵重點包括：
 
 #### 工作流程擴充功能 {#sites-workflow-extensions-6526}
 
-檢視裝載現在會開啟Touch UI套件編輯器，以用於「管理發布」從多個頁面開始的工作流程。 之前，該動作會開啟已棄用的傳統UI封裝編輯器，即使作者是在觸控式UI中啟動工作流程亦然。 作者現在無需離開Touch UI即可檢查裝載。 (SITES-40928)
+檢視裝載現在會開啟Touch UI套件編輯器，以用於「管理發布」從多個頁面開始的工作流程。 之前，該動作會開啟已棄用的傳統UI封裝編輯器，即使作者是在觸控式UI中啟動工作流程亦然。 作者現在會在觸控式UI介面中檢查裝載。 (SITES-40928)
 
 
 ### [!DNL Assets] {#assets-6526}
@@ -325,7 +325,7 @@ Service Pack 26的關鍵重點包括：
 * 增強功能： IBM Content Manager聯結器現在支援IBM Content Manager 8.7，因為IBM已終止支援8.5和8.6版。 (FORMS-6827)
 * 在Windows上，將某些可攜式檔案格式(PDF)檔案轉換為影像（例如TIFF）時，ConvertPDF服務不再中止。 (FORMS-25796)
 * 安全性宣告標籤語言(SAML)驗證現在會使用上傳的身分提供者(IdP)中繼資料的憑證來驗證宣告簽章。 當IdP憑證變更且中繼資料未更新時，驗證會失敗。 (FORMS-24679)
-* 升級至AEM Forms Service Pack 6.5.24.0後，`server.log`和`error.log`不再填入`[XMLSecurity]`警告訊息，例如「Secure parser factory建立失敗，任何建立的XML剖析器都可能遭受XML型漏洞攻擊」。 訊息每秒出現幾次，即使在閒置的伺服器上也是如此，而且會快速消耗磁碟空間。 (FORMS-23717)
+* 升級至AEM Forms Service Pack 6.5.24.0後，`server.log`和`error.log`不再填入`[XMLSecurity]`警告訊息，例如「安全剖析器工廠建立失敗，XML剖析器容易遭受XML型剝削」。 訊息每秒出現幾次，即使在閒置的伺服器上也是如此，而且會快速消耗磁碟空間。 (FORMS-23717)
 * JEE端的元件現在封裝Apache POI 5.4.0。 之前，某些套件組合仍包含Apache POI 3.17和3.9，這些套件在升級至AEM Forms Service Pack 6.5.24.0後會標籤安全性掃描。 (FORMS-23678)
 
 #### Forms Designer {#forms-designer-6526}
@@ -385,7 +385,7 @@ Service Pack 26的關鍵重點包括：
 
 #### Platform{#foundation-platform-6526}
 
-* AEM登入頁面頁尾的「說明」連結現在會開啟一個工作頁面。 之前，該連結指向的marketing.adobe.com URL已不存在。 頁尾設定現在使用[Adobe Experience Manager檔案](https://experienceleague.adobe.com/zh-hant/docs/experience-manager) URL。 (NPR-44388)
+* AEM登入頁面頁尾的「說明」連結現在會開啟一個工作頁面。 之前，連結指向的URL已不存在。 頁尾設定現在使用[Adobe Experience Manager檔案](https://experienceleague.adobe.com/en/docs/experience-manager) URL。 (NPR-44388)
 * 增強功能：AEM傳送電子郵件時，客戶要求使用Microsoft Graph API做為SMTP的替代方案。 票證解析為重複，因為另一個票證已實作Graph API流程。 使用OAuth 2.0的SMTP仍適用於需要離開SMTP基本驗證的客戶。 (GRANITE-57478)
 
 * 在&#x200B;**工具** > **一般** > **組態**&#x200B;瀏覽器中，[有效許可權]對話方塊中的字串現在會正確對齊。 先前，在您選取資料夾、按一下「屬性」並按一下「有效許可權」後，系統會顯示一個反白的字串。 更新版面配置規則以恢復對齊方式。 (CQ-4359166)
@@ -406,7 +406,7 @@ Select i18n字典對話方塊中的「Select根目錄」字串現在會完整顯
 
 #### 翻譯{#foundation-translation-6526}
 
-List元件的樣式選項現在會以使用者的語言顯示。 先前，在作者將List元件新增至體驗片段後，字串（例如「區塊」和「格線」）在樣式選單中仍維持英文。 更新後的資源提供翻譯功能，包括韓文、簡體中文和繁體中文介面。 (CQ-4349666)
+List元件的樣式選項現在會以使用者的語言顯示。 先前，作者將List元件新增至「體驗片段」頁面後，字串（例如「區塊」和「格線」）在「樣式」選單中仍維持英文。 更新後的資源提供翻譯功能，包括韓文、簡體中文和繁體中文介面。 (CQ-4349666)
 
 <!--
 #### User interface{#foundation-ui-6526}
@@ -434,7 +434,7 @@ List元件的樣式選項現在會以使用者的語言顯示。 先前，在作
 
 ### 在[!DNL Experience Manager] 6.5上安裝Service Pack{#install-service-pack}
 
-1. 如果執行個體處於更新模式（從舊版更新執行個體時），請在安裝前重新啟動執行個體。 如果執行個體的目前運作時間很高，Adobe建議重新啟動。
+1. 如果執行個體處於更新模式（從舊版更新執行個體時），請在安裝前重新啟動執行個體。 如果執行個體的目前運作時間很高，Adobe會建議重新啟動。
 
 1. 安裝之前，請為您的[!DNL Experience Manager]執行個體建立快照或全新備份。
 
@@ -448,14 +448,14 @@ List元件的樣式選項現在會以使用者的語言顯示。 先前，在作
 
 >[!NOTE]
 >
->安裝Service Pack期間，Package Manager UI上的對話方塊有時會關閉。 Adobe建議您先等候錯誤記錄檔停止更新，再存取部署。 在確認安裝成功之前，請等待與更新程式套件組合解除安裝相關的特定記錄。 此問題發生在[!DNL Safari]瀏覽器中，但有時也發生在任何瀏覽器中。
+>安裝Service Pack期間，Package Manager UI上的對話方塊有時會關閉。 Adobe建議您先等候錯誤記錄檔停止更新，再存取部署。 在確認安裝成功之前，請等待與解除安裝更新程式套件組合相關的特定記錄。 此問題發生在[!DNL Safari]瀏覽器中，但有時也發生在任何瀏覽器中。
 
 **自動安裝**
 
 您可以使用兩種不同的方法來安裝[!DNL Experience Manager] 6.5.26.0.<!-- UPDATE FOR EACH NEW RELEASE -->
 
 * 伺服器上線時，請將封裝放入`../crx-quickstart/install`資料夾。 套件會自動安裝。
-* 使用封裝管理員[&#128279;](/help/sites-administering/package-manager.md#package-share)的HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
+* 使用封裝管理員](/help/sites-administering/package-manager.md#package-share)的[HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
 
 >[!NOTE]
 >
@@ -483,7 +483,7 @@ List元件的樣式選項現在會以使用者的語言顯示。 先前，在作
 
 使用GraphQL的客戶必須安裝[Experience Manager內容片段搭配GraphQL索引套件1.1.1](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/cfm-graphql-index-def-1.1.1.zip)。
 
-這可讓您根據使用的功能新增所需的索引定義。
+這可讓您根據使用的功能，新增所需的索引定義。
 
 無法安裝此套件會導致GraphQL查詢變慢或失敗。
 
@@ -535,7 +535,7 @@ Adobe打算在產品生命週期結束前保留這些較舊的端點。 Adobe �
 
 <!-- THESE KNOWN ISSUES CARRY OVER EACH RELEASE. THE "PRODUCT UPDATES TEAM" IS SUPPOSED TO VERIFY EACH ISSUE AND LET YOU KNOW IF ANYTHING NEEDS TO BE ADDED, DELETED, OR CHANGED IN THIS LIST. -->
 
-* 與Oak相關的&#x200B;**&#x200B;**
+* 與Oak相關的&#x200B;****
 從Service Pack 13及更高版本開始，下列錯誤記錄檔開始出現，這會影響持續性快取：
 
   ```shell
@@ -601,7 +601,7 @@ Adobe打算在產品生命週期結束前保留這些較舊的端點。 Adobe �
 * 使用者可以在[!DNL Assets]中重新命名資料夾，並將巢狀資料夾發佈至[!DNL Brand Portal]。 但是，在重新發佈根資料夾之前，[!DNL Brand Portal]中的資料夾標題不會更新。
 
 * 安裝[!DNL Experience Manager] 6.5.x.x期間出現下列錯誤和警告訊息：
-  * 「當使用Adobe Target API （IMS驗證）在[!DNL Experience Manager]中設定Target Standard整合時，將體驗片段匯出至Target會導致建立錯誤的選件型別。 Target會建立多個型別為「HTML」/來源「Adobe Target Classic」的選件，而非「體驗片段」/來源「Adobe Experience Manager」型別。
+  * 「當使用Adobe Target API （IMS驗證）在[!DNL Experience Manager]中設定Target Standard整合時，然後將體驗片段匯出至Target會導致建立錯誤的選件型別。 Target不會使用「體驗片段」/來源「Adobe Experience Manager」型別，而會建立數個具有「HTML」/來源「Adobe Target Legacy」型別的選件。
   * `com.adobe.granite.maintenance.impl.TaskScheduler`：在`granite/operations/maintenance`找不到維護期間。
   * 使用彙總函式（例如SUM、MAX和MIN）時，Adaptive Form伺服器端驗證會失敗(CQ-4274424)。
   * `com.adobe.granite.maintenance.impl.TaskScheduler` ：在`granite/operations/maintenance`找不到維護期間。
@@ -618,7 +618,7 @@ Adobe打算在產品生命週期結束前保留這些較舊的端點。 Adobe �
 
   從舊版Service Pack升級至Experience Manager 6.5.26.0後，CRXDE Lite套件組合版本排序會導致Experience Manager無法選取預期的套件。 若要修正版本順序，請安裝Service Pack 26，然後從Software Distribution下載並安裝Hotfix [`CRXDE Lite hotfix GRANITE-76725`](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq660%2Fhotfixes%2Fgranite-76725%2Fcq-6.5.26-hotfix-GRANITE-76725-1.0.zip)。 此Hotfix為僅限版本的更新。 其中不包含程式碼或功能變更。 (GRANITE-76725)
 
-* 內容片段 — 預覽失敗，因為大型片段樹受到DoS保護。 請參閱有關預設GraphQL查詢執行器組態選項[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-23945)的KB文章(SITES-17934)
+* 內容片段 — 預覽失敗，因為大型片段樹受到DoS保護。 請參閱有關預設GraphQL查詢執行器組態選項](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-23945)的[KB文章(SITES-17934)
 
 ### AEM Forms的已知問題 {#known-issues-aem-forms-6526}
 
@@ -644,14 +644,14 @@ Adobe打算在產品生命週期結束前保留這些較舊的端點。 Adobe �
 
 * **WebLogic URL到PDF的轉換失敗。** 如修補程式135所報告，在WebLogic上，透過管理UI或API輸入URL的HTML至PDF轉換在AEM Forms JEE 6.5.26.0 (Service Pack 26)中失敗。 錯誤為`ALC-PDG-052-018: Connection to host cannot be resolved (URL does not exist).`二進位HTML輸入的轉換不受影響。
 
-  此錯誤是由URL連線檢查與WebLogic的HTTPS連線處理常式不相容所導致。 這並不一定表示URL無效。 請勿僅因為出現此錯誤而變更有效的URL。
+  URL連線檢查與WebLogic的HTTPS連線處理常式不相容，造成錯誤。 這並不一定表示URL無效。 請勿僅因為出現此錯誤而變更有效的URL。
 
   修補136中未包含WebLogic URL轉換為PDF的修正，需要個別的Hotfix。
 
 
-* 如修補程式135所報告，在IBM WebSphere上，透過AEM Forms Workbench中的「叫用Web服務」活動載入Web服務描述語言(WSDL)檔案，AEM Forms JEE 6.5.26.0 (Service Pack 26)可能會失敗。 相同的操作在JBoss上運作。 (FORMS-29972)
+* 如修補程式135所報告，在IBM WebSphere上，透過AEM Forms Workbench中的「叫用Web服務」活動載入WSDL檔案時，可能會因AEM Forms JEE 6.5.26.0 (Service Pack 26)而失敗。 相同的操作在JBoss上運作。 (FORMS-29972)
 
-  **因應措施：**&#x200B;在裝載AEM Forms JEE的WebSphere應用程式伺服器上新增Java虛擬機器器(JVM)引數。 這是伺服器端設定，而非Workbench使用者端設定。
+  **因應措施：**&#x200B;在裝載AEM Forms JEE的WebSphere應用程式伺服器上新增Java虛擬機器器(JVM)引數。 此設定是伺服器端，而非Workbench使用者端設定。
 
   1. 開啟裝載AEM Forms JEE之WebSphere應用程式伺服器的JVM設定。
   1. 將下列引數新增至伺服器JVM引數。 保留現有的引數。
@@ -690,11 +690,11 @@ Adobe打算在產品生命週期結束前保留這些較舊的端點。 Adobe �
 這些網站僅供客戶使用。 若您是客戶並且需要存取權，請聯絡您的 Adobe 客戶經理。
 
 * [在 licensing.adobe.com 下載產品](https://licensing.adobe.com/)
-* [聯絡 Adobe 客戶支援](https://experienceleague.adobe.com/zh-hant/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#)。
+* [聯絡 Adobe 客戶支援](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#)。
 
 >[!MORELIKETHIS]
 >
->* [[!DNL Experience Manager] 產品頁面](https://business.adobe.com/tw/products/experience-manager/adobe-experience-manager.html)
+>* [[!DNL Experience Manager] 產品頁面](https://business.adobe.com/products/experience-manager/adobe-experience-manager.html)
 >* [[!DNL Experience Manager] 6.5檔案](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65)
 >* [訂閱Adobe優先產品更新](https://www.adobe.com/tw/subscription/priority-product-update.html)
 
