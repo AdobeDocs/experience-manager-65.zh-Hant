@@ -95,7 +95,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;3. 安裝Microsoft Visual C++可轉散發套件
 
-* 在安裝Microsoft 6.5 Forms的電腦上，下載並安裝適用於Visual Studio 2015、2017、2019和2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)的[64位元版AEM Visual C++可轉散發套件。
+* 在安裝Microsoft 6.5 Forms的電腦上，下載並安裝適用於Visual Studio 2015、2017、2019和2022[&#128279;](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)的64位元版AEM Visual C++可轉散發套件。
 
 >[!NOTE]
 >
@@ -152,7 +152,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 >
 >* 在JEE Service Pack上安裝AEM Forms後，您必須先從`crx-repository\install`資料夾中移除Forms附加元件套件，才能重新啟動Appserver。 從[軟體發佈入口網站](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)下載最新的Forms附加元件套件。
 >* 建議您使用&#39;Ctrl + C&#39;命令來停止SDK。 使用替代方法重新啟動AEM SDK （例如停止Java程式），會導致AEM開發環境不一致。
->* 針對JEE](/help/release-notes/aem-forms-hotfix.md)上緩解AEM Forms之Spring Framework弱點的[Hotfix，在叢集環境中部署時，必須確保定位器是使用JDK 17啟動的。
+>* 針對JEE[&#128279;](/help/release-notes/aem-forms-hotfix.md)上緩解AEM Forms之Spring Framework弱點的Hotfix，在叢集環境中部署時，必須確保定位器是使用JDK 17啟動的。
 
 ### 解決WebLogic拓撲驗證失敗的問題 {#weblogic-topology-validation}
 
@@ -203,7 +203,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 * 伺服器上線時，請將封裝放入`../crx-quickstart/install`資料夾。
 套件會自動安裝。
 
-* 使用封裝管理員](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)的[HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
+* 使用封裝管理員[&#128279;](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)的HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
 
   >[!NOTE]
   >
@@ -254,7 +254,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++ &#x200B;3. 安裝Microsoft Visual C++可轉散發套件
 
-* 在安裝Microsoft 6.5 Forms的電腦上，下載並安裝適用於Visual Studio 2015、2017、2019和2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)的[64位元版AEM Visual C++可轉散發套件。
+* 在安裝Microsoft 6.5 Forms的電腦上，下載並安裝適用於Visual Studio 2015、2017、2019和2022[&#128279;](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)的64位元版AEM Visual C++可轉散發套件。
 
 >[!NOTE]
 >
@@ -276,7 +276,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 您可以使用兩種不同的方法來自動安裝[!DNL Experience Manager] Service Pack。<!--  UPDATE FOR EACH NEW RELEASE -->
 
 * 伺服器上線時，請將封裝放入`../crx-quickstart/install`資料夾。 套件會自動安裝。
-* 使用封裝管理員](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)的[HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
+* 使用封裝管理員[&#128279;](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)的HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
 
   >[!NOTE]
   >
