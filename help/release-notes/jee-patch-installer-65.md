@@ -23,9 +23,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: 095cb8e03dc9de007ce81380c8688150d4ec94cb
 workflow-type: tm+mt
-source-wordcount: '593'
+source-wordcount: '594'
 ht-degree: 19%
 ---
 # AEM Forms JEE修補程式安裝程式 {#aem-forms-jee-patch-installer}
@@ -42,7 +42,7 @@ AEM 6.5 Forms JEE修補程式安裝程式包含此修補程式發行前，AEM 6.
 
 * AEM 6.5 Forms
 
-## 安裝和設定修補程式 {#installing-and-configuring-the-patch}
+## 安裝及設定修補程式 {#installing-and-configuring-the-patch}
 
 1. 備份&lt;*AEM_forms_root*>/deploy資料夾。 如果決定解除安裝快速修正，則此為必要操作。
 1. 停止應用程式伺服器。
@@ -63,7 +63,7 @@ AEM 6.5 Forms JEE修補程式安裝程式包含此修補程式發行前，AEM 6.
    這會啟動安裝精靈，引導您完成安裝。
 
 1. 在 Introduction 面板上，按一下 **[!UICONTROL Next]**。
-1. 在「**選擇安裝資料夾**」畫面上，確認顯示的預設位置對您現有的安裝而言是正確的，或按一下「**[!UICONTROL 瀏覽]**」以選取安裝AEM表單的替代資料夾，然後按一下「**[!UICONTROL 下一步]**」。
+1. 在「**選擇安裝資料夾**」畫面上，確認顯示的預設位置對您現有的安裝而言是正確的，或按一下「**[!UICONTROL 瀏覽]**」以選取安裝AEM Forms的替代資料夾，然後按一下「**[!UICONTROL 下一步]**」。
 1. 閱讀 Quick Fix Patch Summary 資訊，然後按一下 **[!UICONTROL Next]**。
 1. 閱讀 Pre-Installation Summary 資訊，然後按一下 **[!UICONTROL Install]**。
 1. 安裝後，按一下 **[!UICONTROL Next]**，將快速修正更新套用至已安裝的檔案。
@@ -80,9 +80,9 @@ AEM 6.5 Forms JEE修補程式安裝程式包含此修補程式發行前，AEM 6.
 
 1. **[僅適用於Unix型]：**
 
-   * 預設會選取&#x200B;**啟動組態管理員**&#x200B;核取方塊。 按一下&#x200B;**[!UICONTROL 完成]**&#x200B;立即執行Configuration Manager，或稍後執行&#x200B;**組態管理員**，取消選取&#x200B;**啟動組態管理員**&#x200B;選項，然後再按一下&#x200B;**[!UICONTROL 完成]**。 您可以使用`[AEM_forms_root]/configurationManager/bin`目錄中的適當指令碼，稍後再啟動&#x200B;**組態管理員**。
+   * 系統依預設會選取&#x200B;**啟動組態管理員**&#x200B;核取方塊。 按一下&#x200B;**[!UICONTROL 完成]**&#x200B;立即執行Configuration Manager，或稍後執行&#x200B;**組態管理員**，取消選取&#x200B;**啟動組態管理員**&#x200B;選項，然後再按一下&#x200B;**[!UICONTROL 完成]**。 您可以使用`[AEM_forms_root]/configurationManager/bin`目錄中的適當指令碼，稍後再啟動&#x200B;**組態管理員**。
 
-1. 視您的應用程式伺服器而定，選擇下列其中一份檔案，然後依照&#x200B;*設定和部署AEM表單*&#x200B;區段中的指示操作。
+1. 視您的應用程式伺服器而定，選擇下列其中一份檔案，然後依照&#x200B;*設定和部署AEM Forms*&#x200B;一節中的指示操作。
 
    * [安裝和部署AEM forms for JBoss®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_tw)
    * [安裝和部署AEM forms for WebSphere®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_tw)
@@ -93,7 +93,7 @@ AEM 6.5 Forms JEE修補程式安裝程式包含此修補程式發行前，AEM 6.
 
 ### SAML設定 {#saml-configurations}
 
-如果您已設定SAML驗證，且面臨大型IDP中繼資料的問題，請在安裝修補程式後執行下列動作：
+如果您已設定SAML驗證，但遇到大型IDP中繼資料的問題，請在安裝修補程式後執行下列動作：
 
 1. 在應用程式伺服器中設定下列系統屬性：\
    `um.saml.enable.large.xml=true`
@@ -102,7 +102,7 @@ AEM 6.5 Forms JEE修補程式安裝程式包含此修補程式發行前，AEM 6.
 
 >[!NOTE]
 >
-> 建議您使用&#39;Ctrl + C&#39;命令重新啟動SDK。 使用替代方法重新啟動AEM SDK （例如停止Java程式），可能會導致AEM開發環境不一致。
+> 建議您使用「Ctrl + C」鍵盤快速鍵來停止SDK。 使用替代方法重新啟動AEM SDK （例如停止Java程式），會導致AEM開發環境不一致。
 
 ## 受影響的模組 {#impacted-modules}
 
