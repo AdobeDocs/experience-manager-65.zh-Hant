@@ -1,6 +1,6 @@
 ---
-title: 適用於AEM Forms的AEM Forms修補程式安裝指示
-description: 適用於OSGi和JEE環境的AEM Forms Service Pack安裝指示
+title: AEM Forms修補程式安裝指示
+description: 適用於OSGi和JEE環境的AEM Forms Service Pack安裝指示。
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -21,17 +21,18 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
+source-git-commit: 24e0a5b3ec2d9d63a10e8e155788c1c8dfd6b9d4
 workflow-type: tm+mt
-source-wordcount: '2296'
-ht-degree: 14%
+source-wordcount: '2291'
+ht-degree: 15%
 ---
-# AEM 6.5 Forms Service Pack安裝指示 {#aem-form-patch-installation-instructions}
+# AEM Forms修補程式安裝指示 {#aem-forms-patch-installation-instructions}
+
 
 ## 版本資訊
 
 | 產品 | Adobe Experience Manager 6.5 Forms |
-|---|---|
+| --- | --- |
 | 版本 | 6.5.25.0 |
 | 類型 | Service Pack 發行 |
 | 日期 | 2026年6月10日 |
@@ -126,7 +127,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. 閱讀Service Pack摘要資訊，然後按一下&#x200B;**[!UICONTROL 下一步]**。
 1. 閱讀 Pre-Installation Summary 資訊，然後按一下 **[!UICONTROL Install]**。
 1. 安裝後，按一下 **[!UICONTROL Next]**，將快速修正更新套用至已安裝的檔案。
-1. **[僅適用於Windows]：**&#x200B;請執行下列其中一個步驟：
+1. **僅適用於Windows：**&#x200B;請執行下列其中一個步驟：
 
    * 取消選取&#x200B;**Start Configuration Manager**&#x200B;選項，再按一下&#x200B;**[!UICONTROL 完成]**。 使用`[aem-forms root]\configurationManager\bin`中的&#x200B;**ConfigurationManager.bat**&#x200B;檔案執行&#x200B;**Configuration Manager**。
 
@@ -136,7 +137,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* 更新或取代&#x200B;**ConfigurationManager.bat**&#x200B;檔案可協助您避免手動更新.lax檔案。
 
-1. **[僅適用於Unix架構]：**&#x200B;系統預設會選取&#x200B;**啟動組態管理員**&#x200B;核取方塊。 按一下&#x200B;**[!UICONTROL 完成]**&#x200B;立即執行Configuration Manager，或稍後執行&#x200B;**組態管理員**，取消選取&#x200B;**啟動組態管理員**&#x200B;選項，然後再按一下&#x200B;**[!UICONTROL 完成]**。 您可以使用`[AEM_forms_root]/configurationManager/bin`目錄中的適當指令碼，稍後再啟動&#x200B;**組態管理員**。
+1. **僅適用於Unix：**&#x200B;系統預設會選取&#x200B;**啟動組態管理員**&#x200B;核取方塊。 按一下&#x200B;**[!UICONTROL 完成]**&#x200B;立即執行Configuration Manager，或稍後執行&#x200B;**組態管理員**，取消選取&#x200B;**啟動組態管理員**&#x200B;選項，然後再按一下&#x200B;**[!UICONTROL 完成]**。 您可以使用`[AEM_forms_root]/configurationManager/bin`目錄中的適當指令碼，稍後再啟動&#x200B;**組態管理員**。
 
 1. 視您的應用程式伺服器而定，選擇下列其中一份檔案，然後依照&#x200B;*設定和部署AEM Forms*&#x200B;一節中的指示操作。
 

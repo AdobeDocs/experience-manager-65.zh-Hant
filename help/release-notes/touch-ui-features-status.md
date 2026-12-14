@@ -21,16 +21,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 0ebbe05729efef4b6dab6b77f7176ca7566a352d
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1144'
 ht-degree: 14%
 ---
-# 觸控式 UI 功能狀態 {#touch-ui-feature-status}
+# 觸控式UI功能狀態 {#touch-ui-feature-status}
 
-Adobe Experience Manager (AEM) 6.4之後的[傳統UI已棄用](../release-notes/deprecated-removed-features.md)。 Adobe不再對傳統UI進行任何增強功能，而是鼓勵使用者使用觸控式UI提供的強大新功能。
+Adobe Experience Manager (AEM) 6.4之後的[傳統UI已棄用](../release-notes/deprecated-removed-features.md)。 Adobe不再對傳統UI進行任何增強功能，而是鼓勵使用者使用觸控式UI中提供的新功能。
 
-自6.0版開始，AEM推出稱為「觸控式UI」（稱為「觸控式UI」）的新使用者介面，此介面會與[!DNL Adobe Experience Cloud]及整體Adobe使用者介面准則保持一致。 隨著功能接近同位，這成為AEM中的標準UI，具有稱為「傳統UI」的舊式案頭導向介面。
+從6.0版開始，AEM推出了稱為「觸控式UI」（稱為「觸控式UI」）的新使用者介面，此介面會與[!DNL Adobe Experience Cloud]及整體Adobe使用者介面准則保持一致。 隨著功能接近同位化，此UI成為AEM中的標準UI，具有稱為「傳統UI」的舊式案頭導向介面。
 
 雖然大部分的功能都存在於觸控式UI中，但有些功能尚不完整，且會在未來版本中新增。
 
@@ -44,7 +44,7 @@ Adobe Experience Manager (AEM) 6.4之後的[傳統UI已棄用](../release-notes/
 
 >[!NOTE]
 >
->此清單力求完整，但並非詳盡無遺。
+>此清單旨在提供完整內容，但並未列出所有內容。
 
 ## 圖例 {#legend}
 
@@ -52,11 +52,11 @@ Adobe Experience Manager (AEM) 6.4之後的[傳統UI已棄用](../release-notes/
 * **大部分**：此功能主要在觸控式UI中提供。
 * **遺失**：觸控式UI中不存在此功能，必須使用Classic UI來執行此動作。
 * **已取代**：功能已由運作方式不同的新實作取代。
-* **已移除**：觸控式UI中不再有這項功能，且將不會被取代。
+* **已移除**：觸控式UI中不再有這項功能，因此未加以取代。
 
 ## 功能狀態：網站管理員 {#feature-status-sites-admin}
 
-這是傳統UI網站管理員(`/siteadmin`)的功能清單，以及觸控式UI (`/sites.html`)中的狀態。
+此清單是傳統UI網站管理員(`/siteadmin`)功能摘要，以及觸控式UI (`/sites.html`)中的狀態。
 
 | 功能 | 狀態 | 評論 |
 |--- |--- |--- |
@@ -94,7 +94,7 @@ Adobe Experience Manager (AEM) 6.4之後的[傳統UI已棄用](../release-notes/
 
 ## 功能狀態：頁面編輯器 {#feature-status-page-editor}
 
-這是傳統UI頁面編輯器(`/cf#`)的功能清單，以及觸控式(`/editor.html`)的狀態。
+此清單是傳統UI頁面編輯器(`/cf#`)功能摘要，以及觸控式UI (`/editor.html`)中的狀態。
 
 | 功能 | 狀態 | 評論 |
 |--- |--- |--- |
@@ -141,11 +141,11 @@ Adobe Experience Manager (AEM) 6.4之後的[傳統UI已棄用](../release-notes/
 
 ## 功能狀態：文字、表格和影像編輯器 {#feature-status-text-table-and-image-editors}
 
-這是傳統UI文字、表格和影像編輯器所擁有的功能清單，以及觸控式UI中的狀態。
+此清單概述傳統UI文字、表格和影像編輯器所具有的功能，以及觸控式UI中的狀態。
 
 | 功能 | 狀態 | 評論 |
-|--- |--- |--- |
-| RTF 編輯器 | 完成 | 可在原位、對話方塊及全熒幕中使用。 |
+| --- | --- | --- |
+| RTF 編輯器 | 完成 | 可在原位、對話方塊中及全熒幕中使用。 |
 | 啟用/停用RTE外掛程式 | 完成 | 可使用[範本編輯器](/help/sites-authoring/templates.md)完成它。 |
 | 針對純文字使用RTE | 完成 |  |
 | RTE外掛程式：連結和錨點 | 完成 |  |
@@ -177,7 +177,7 @@ Adobe Experience Manager (AEM) 6.4之後的[傳統UI已棄用](../release-notes/
 
 ## 功能狀態：工具 {#feature-status-tools}
 
-這是傳統UI所擁有的各種工具清單，以及觸控式UI中的狀態。
+此清單是傳統UI所包含各種工具的摘要，以及觸控式UI中的狀態。
 
 | 功能 | 狀態 | 評論 |
 |--- |--- |--- |
