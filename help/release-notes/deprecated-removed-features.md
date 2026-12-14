@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: efd3c8e390cdbb5b5cc526906f7a2d756a978c21
+source-git-commit: c4ebc0b7aff095df852f918b1323a66412b19eb1
 workflow-type: tm+mt
-source-wordcount: '1909'
-ht-degree: 19%
+source-wordcount: '1902'
+ht-degree: 16%
 ---
 # 已棄用和已移除的功能 {#deprecated-and-removed-features}
 
@@ -33,20 +33,20 @@ Search&Promote is end-of-life September 1, 2022 | Assets | If a user does not ha
 |Adobe Search & Promote|The integration with Adobe Search & Promote is deprecated. Adobe does not plan to make further enhancements to the Search & Promote integration. Adobe Search & Promote integration remains fully supported while being deprecated.|||
 -->
 
-Adobe 持續評估產品功能，以更新或替代的方式來改善或取代舊功能，以提升客戶享有的整體價值，且隨時謹慎考慮是否回溯相容。
+Adobe會評估產品功能，使用現代替代方式來更新或取代舊功能，以提升客戶價值，同時考慮與舊版的相容性。
 
 若要傳達即將移除或取代 Adobe Experience Manager (AEM) 功能的訊息，請套用下列規則：
 
 1. 首先公告功能已棄用。 雖已棄用，功能仍可繼續使用，但往後不會再進行增強。
-1. 最早會於下一個主要版本中移除已棄用的功能。 實際的目標移除日期將於稍後宣佈。
+1. 最早會於下一個主要版本中移除已棄用的功能。 稍後會宣佈實際的目標移除日期。
 
 此程序讓客戶在實際移除功能之前，至少還有一個發行週期的時間可以調整其實施方案，使其適應已棄用功能的新版本或後續功能。
 
 ## 已棄用功能 {#deprecated-features}
 
-本節提供AEM 6.5中標示為過時的功能。 通常，未來新發行版本預計移除的功能，將先設為過時並提供其他選項。
+本節提供AEM 6.5中標示為過時的功能。 未來新版本預計移除的功能，將先設為過時並提供其他選項。
 
-建議客戶檢查其目前的部署中是否使用這些特點/功能，並規劃變更其實施方案，改用所提供的替代方案。
+建議客戶檢視是否在目前的部署中使用這些功能。 他們應規劃變更實作，改用所提供的替代方案。
 
 | 區域 | 功能 | 替代方案 | 版本 (SP) |
 |---|---|---|---|
@@ -87,9 +87,9 @@ Adobe 持續評估產品功能，以更新或替代的方式來改善或取代�
 | 區域 | 功能 | 替代方案 | 版本 (SP) |
 |--- |--- |--- |--- |
 | Sites | 內容片段文字摘要 | 無可用的替代方案。 | 6.5.26.0 |
-| Commerce | AEM CIF Classic已移除。 | 您應該移轉至[AEM CIF](/help/commerce/cif/migration.md)。 如果您仍然需要CIF Classic，已建立相容性套件，請[聯絡Adobe客戶支援](https://experienceleague.adobe.com/zh-hant?support-solution=General#support)。 | 6.5.22.0 |
-| 與[!DNL Experience Cloud]整合 | 您可以透過[!DNL Adobe I/O]使用設定，將您的資產與[!DNL Experience Cloud]同步化。 [!DNL Adobe Experience Cloud]先前稱為[!DNL Adobe Experience Cloud]。 | 若您有任何疑問，請[聯絡Adobe客戶支援](https://experienceleague.adobe.com/zh-hant?support-solution=General#support)。 |  |
-| Analytics Activity Map | AEM中包含的Activity Map版本。 | 由於 Adobe Analytics API 中的安全性變更，AEM 中包含的 Activity Map 版本已無法再使用。 使用Adobe Analytics[&#128279;](https://experienceleague.adobe.com/docs/analytics/analyze/activity-map/getting-started/get-started-users/activitymap-install.html?lang=zh-Hant)提供的ActivityMap外掛程式。 |  |
+| Commerce | AEM CIF Classic已移除。 | 您應該移轉至[AEM CIF](/help/commerce/cif/migration.md)。 如果您仍然需要CIF Classic，已建立相容性套件，請[聯絡Adobe客戶支援](https://experienceleague.adobe.com/?support-solution=General#support)。 | 6.5.22.0 |
+| 與[!DNL Experience Cloud]整合 | 您可以透過[!DNL Adobe I/O]使用設定，將您的資產與[!DNL Experience Cloud]同步化。 [!DNL Adobe Experience Cloud]先前稱為[!DNL Adobe Experience Cloud]。 | 若您有任何疑問，請[聯絡Adobe客戶支援](https://experienceleague.adobe.com/?support-solution=General#support)。 |  |
+| Analytics Activity Map | AEM中包含的Activity Map版本。 | 由於 Adobe Analytics API 中的安全性變更，AEM 中包含的 Activity Map 版本已無法再使用。 使用Adobe Analytics](https://experienceleague.adobe.com/docs/analytics/analyze/activity-map/getting-started/get-started-users/activitymap-install.html)提供的[ActivityMap外掛程式。 |  |
 | 整合 | ExactTarget整合已從預設分送（快速入門）中移除，且不再提供。 | 沒有替代專案。 |  |
 | 整合 | Salesforce Force API整合已從預設發佈(Quickstart)中移除，現在是一個要從[軟體發佈](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html)安裝的額外套件。 | 此功能仍可使用。 |  |
 | Forms | 已移除對Adobe中央移轉Bridge服務的支援，因為已不再支援Adobe中央產品。 | 沒有替代專案。 |  |
