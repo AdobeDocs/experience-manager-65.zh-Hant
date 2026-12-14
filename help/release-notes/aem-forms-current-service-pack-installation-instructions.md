@@ -1,6 +1,6 @@
 ---
-title: 適用於AEM Forms的AEM Forms修補程式安裝指示
-description: 適用於OSGi和JEE環境的AEM Forms Service Pack安裝指示
+title: AEM Forms修補程式安裝指示
+description: 適用於OSGi和JEE環境的AEM Forms Service Pack安裝指示。
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -21,21 +21,22 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
+source-git-commit: 24e0a5b3ec2d9d63a10e8e155788c1c8dfd6b9d4
 workflow-type: tm+mt
-source-wordcount: '2296'
-ht-degree: 14%
+source-wordcount: '2291'
+ht-degree: 15%
 ---
-# AEM 6.5 Forms Service Pack安裝指示 {#aem-form-patch-installation-instructions}
+# AEM Forms修補程式安裝指示 {#aem-forms-patch-installation-instructions}
+
 
 ## 版本資訊
 
 | 產品 | Adobe Experience Manager 6.5 Forms |
-|---|---|
+| --- | --- |
 | 版本 | 6.5.25.0 |
 | 類型 | Service Pack 發行 |
 | 日期 | 2026年6月10日 |
-| 下載 URL | [最新AEM Forms版本](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=zh-Hant) |
+| 下載 URL | [最新AEM Forms版本](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html) |
 
 >[!NOTE]
 >
@@ -72,7 +73,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 備份您的現有環境
 
-1. 備份您的[Adobe CRX存放庫、資料庫結構描述和GDS （全域檔案儲存）](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
+1. 備份您的[Adobe CRX存放庫、資料庫結構描述和GDS （全域檔案儲存）](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
 1. 備份&lt;*AEM_forms_root*>/deploy資料夾。
 
 >[!NOTE]
@@ -95,7 +96,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;3. 安裝Microsoft Visual C++可轉散發套件
 
-* 在安裝Microsoft 6.5 Forms的電腦上，下載並安裝適用於Visual Studio 2015、2017、2019和2022[&#128279;](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)的64位元版AEM Visual C++可轉散發套件。
+* 在安裝Microsoft 6.5 Forms的電腦上，下載並安裝適用於Visual Studio 2015、2017、2019和2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)的[64位元版AEM Visual C++可轉散發套件。
 
 >[!NOTE]
 >
@@ -126,7 +127,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. 閱讀Service Pack摘要資訊，然後按一下&#x200B;**[!UICONTROL 下一步]**。
 1. 閱讀 Pre-Installation Summary 資訊，然後按一下 **[!UICONTROL Install]**。
 1. 安裝後，按一下 **[!UICONTROL Next]**，將快速修正更新套用至已安裝的檔案。
-1. **[僅適用於Windows]：**&#x200B;請執行下列其中一個步驟：
+1. **僅適用於Windows：**&#x200B;請執行下列其中一個步驟：
 
    * 取消選取&#x200B;**Start Configuration Manager**&#x200B;選項，再按一下&#x200B;**[!UICONTROL 完成]**。 使用`[aem-forms root]\configurationManager\bin`中的&#x200B;**ConfigurationManager.bat**&#x200B;檔案執行&#x200B;**Configuration Manager**。
 
@@ -136,7 +137,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* 更新或取代&#x200B;**ConfigurationManager.bat**&#x200B;檔案可協助您避免手動更新.lax檔案。
 
-1. **[僅適用於Unix架構]：**&#x200B;系統預設會選取&#x200B;**啟動組態管理員**&#x200B;核取方塊。 按一下&#x200B;**[!UICONTROL 完成]**&#x200B;立即執行Configuration Manager，或稍後執行&#x200B;**組態管理員**，取消選取&#x200B;**啟動組態管理員**&#x200B;選項，然後再按一下&#x200B;**[!UICONTROL 完成]**。 您可以使用`[AEM_forms_root]/configurationManager/bin`目錄中的適當指令碼，稍後再啟動&#x200B;**組態管理員**。
+1. **僅適用於Unix：**&#x200B;系統預設會選取&#x200B;**啟動組態管理員**&#x200B;核取方塊。 按一下&#x200B;**[!UICONTROL 完成]**&#x200B;立即執行Configuration Manager，或稍後執行&#x200B;**組態管理員**，取消選取&#x200B;**啟動組態管理員**&#x200B;選項，然後再按一下&#x200B;**[!UICONTROL 完成]**。 您可以使用`[AEM_forms_root]/configurationManager/bin`目錄中的適當指令碼，稍後再啟動&#x200B;**組態管理員**。
 
 1. 視您的應用程式伺服器而定，選擇下列其中一份檔案，然後依照&#x200B;*設定和部署AEM Forms*&#x200B;一節中的指示操作。
 
@@ -152,7 +153,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 >
 >* 在JEE Service Pack上安裝AEM Forms後，您必須先從`crx-repository\install`資料夾中移除Forms附加元件套件，才能重新啟動Appserver。 從[軟體發佈入口網站](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)下載最新的Forms附加元件套件。
 >* 建議您使用&#39;Ctrl + C&#39;命令來停止SDK。 使用替代方法重新啟動AEM SDK （例如停止Java程式），會導致AEM開發環境不一致。
->* 針對JEE[&#128279;](/help/release-notes/aem-forms-hotfix.md)上緩解AEM Forms之Spring Framework弱點的Hotfix，在叢集環境中部署時，必須確保定位器是使用JDK 17啟動的。
+>* 針對JEE](/help/release-notes/aem-forms-hotfix.md)上緩解AEM Forms之Spring Framework弱點的[Hotfix，在叢集環境中部署時，必須確保定位器是使用JDK 17啟動的。
 
 ### 解決WebLogic拓撲驗證失敗的問題 {#weblogic-topology-validation}
 
@@ -203,7 +204,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 * 伺服器上線時，請將封裝放入`../crx-quickstart/install`資料夾。
 套件會自動安裝。
 
-* 使用封裝管理員[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)的HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
+* 使用封裝管理員](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)的[HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
 
   >[!NOTE]
   >
@@ -237,7 +238,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 備份您的現有環境
 
-1. 備份[Adobe CRX儲存庫和資料庫結構描述](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
+1. 備份[Adobe CRX儲存庫和資料庫結構描述](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)。
 
 >[!NOTE]
 >
@@ -254,7 +255,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++ &#x200B;3. 安裝Microsoft Visual C++可轉散發套件
 
-* 在安裝Microsoft 6.5 Forms的電腦上，下載並安裝適用於Visual Studio 2015、2017、2019和2022[&#128279;](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)的64位元版AEM Visual C++可轉散發套件。
+* 在安裝Microsoft 6.5 Forms的電腦上，下載並安裝適用於Visual Studio 2015、2017、2019和2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)的[64位元版AEM Visual C++可轉散發套件。
 
 >[!NOTE]
 >
@@ -268,7 +269,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. 如果執行個體處於更新模式（從舊版更新執行個體時），請在安裝前重新啟動執行個體。 如果執行個體的目前運作時間很高，Adobe建議重新啟動。
 1. 安裝之前，請為您的[!DNL Experience Manager]執行個體建立快照或全新備份。
 1. 從[軟體發佈](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)下載Service Pack。<!-- UPDATE FOR EACH NEW RELEASE -->
-1. 開啟封裝管理員，然後選取&#x200B;**[!UICONTROL 上傳封裝]**&#x200B;以上傳封裝。 若要深入瞭解，請參閱[封裝管理員](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。
+1. 開啟封裝管理員，然後選取&#x200B;**[!UICONTROL 上傳封裝]**&#x200B;以上傳封裝。 若要深入瞭解，請參閱[封裝管理員](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)。
 1. 將套件Select，然後選取&#x200B;**[!UICONTROL 安裝]**。
 
 **自動安裝**
@@ -276,7 +277,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 您可以使用兩種不同的方法來自動安裝[!DNL Experience Manager] Service Pack。<!--  UPDATE FOR EACH NEW RELEASE -->
 
 * 伺服器上線時，請將封裝放入`../crx-quickstart/install`資料夾。 套件會自動安裝。
-* 使用封裝管理員[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)的HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
+* 使用封裝管理員](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)的[HTTP API。 使用`cmd=install&recursive=true`安裝巢狀套件。
 
   >[!NOTE]
   >
